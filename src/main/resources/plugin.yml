@@ -1,0 +1,6 @@
+name: ChallengeCore
+version: '1.0-SNAPSHOT'
+main: de.lulurobb.challengeCore.ChallengeCore
+api-version: '1.21'
+commands:
+  challenges:
